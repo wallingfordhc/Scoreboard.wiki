@@ -12,6 +12,7 @@ What you see
 
 Behind the scenes
 
+ - controller
  - power
  - connectivity
  - digit output
