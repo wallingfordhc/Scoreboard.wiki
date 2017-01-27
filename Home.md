@@ -6,6 +6,7 @@ components
 
 What you see
  - Overall scoreboard design
+ - NFRs
  - team names
  - score digits
  - timing
