@@ -4,4 +4,6 @@ https://www.youtube.com/watch?v=VAa4duqMrgs&t=38s
 
 http://kevindarrah.com/download/arduino_code/WS1812_V4_FOR_VIDEO.ino
 
+https://www.pjrc.com/teensy/td_libs_OctoWS2811.html
+
 
