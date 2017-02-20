@@ -20,4 +20,12 @@ Behind the scenes
  - timer output
  - team output
  - score output
+POV v1
+
+Created prototype from 1m strip of addressable LEDs
+Tested on blue on cardboard background. Not bright enough in the bright sunlight
+
+
+
+
 
