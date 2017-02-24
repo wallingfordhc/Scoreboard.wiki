@@ -8,3 +8,5 @@ https://www.pjrc.com/teensy/td_libs_OctoWS2811.html
 
 https://forum.pjrc.com/search.php?searchid=2027769
 
+great scrolling sign - https://wp.josh.com/2016/05/20/huge-scrolling-arduino-led-sign/
+
